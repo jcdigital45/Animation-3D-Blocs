@@ -1,0 +1,11 @@
+node_modules/
+out/
+.cache/
+.venv/
+__pycache__/
+public/audio/
+projects/*/final.json
+projects/*/sheet.json
+projects/*/storyboard.json
+projects/*/board_labels.json
+projects/*/beats.md

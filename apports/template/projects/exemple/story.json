@@ -1,0 +1,1679 @@
+{
+ "audio": "audio/exemple.wav",
+ "names": [
+  "Menteuse"
+ ],
+ "sfx": [],
+ "format": "vertical",
+ "shots": [
+  {
+   "id": "001",
+   "cue": 0,
+   "set": "villageAfricain",
+   "look": "GRAND_JOUR",
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 36
+   },
+   "actors": [
+    {
+     "character": "awa",
+     "pos": [
+      0,
+      0
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       2.09,
+       4.3,
+       2.38
+      ],
+      "target": [
+       0,
+       4.5,
+       -6
+      ]
+     },
+     {
+      "u": 0.5,
+      "pos": [
+       6.53,
+       10,
+       20.2
+      ],
+      "target": [
+       0,
+       4.5,
+       -6
+      ],
+      "ease": "easeOutQuad"
+     },
+     {
+      "u": 1,
+      "pos": [
+       6.79,
+       10,
+       21.25
+      ],
+      "target": [
+       0,
+       4.5,
+       -6
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "crowds": [
+    {
+     "palette": "afrique",
+     "count": 24,
+     "area": [
+      -9,
+      -46,
+      9,
+      -12
+     ],
+     "facing": 0,
+     "walk": 0.5,
+     "bothWays": true,
+     "mood": "calm"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "souffle_long",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "002",
+   "cue": 3,
+   "set": "villageAfricain",
+   "look": "GRAND_JOUR",
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 36
+   },
+   "actors": [
+    {
+     "character": "kofi",
+     "pos": [
+      0,
+      0
+     ],
+     "yaw": 8,
+     "faces": [
+      {
+       "f": 0,
+       "v": "neutralTalk"
+      },
+      {
+       "f": 29,
+       "v": "dotSmile"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "pointUp",
+       "word": 6
+      }
+     ],
+     "talk": true
+    },
+    {
+     "character": "ombre",
+     "pos": [
+      3.4,
+      -2
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "f": 29,
+       "v": "worried"
+      }
+     ],
+     "ombre": false,
+     "blink": false
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "f": -1,
+      "pos": [
+       2.66,
+       4.8,
+       13.92
+      ],
+      "target": [
+       10.15,
+       3.6,
+       -0.94
+      ]
+     },
+     {
+      "f": 5,
+      "pos": [
+       2.66,
+       4.8,
+       13.92
+      ],
+      "target": [
+       1.2,
+       3.6,
+       0
+      ],
+      "ease": "easeOutCubic"
+     },
+     {
+      "u": 1,
+      "pos": [
+       2.43,
+       4.8,
+       11.7
+      ],
+      "target": [
+       1.2,
+       3.6,
+       0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "crowds": [
+    {
+     "palette": "afrique",
+     "count": 24,
+     "area": [
+      -9,
+      -46,
+      9,
+      -12
+     ],
+     "facing": 0,
+     "walk": 0.5,
+     "bothWays": true,
+     "mood": "calm"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "pop",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "003",
+   "cue": 9,
+   "set": "villageAfricain",
+   "look": "GRAND_JOUR",
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 36
+   },
+   "actors": [
+    {
+     "character": "kofi",
+     "pos": [
+      0,
+      0
+     ],
+     "yaw": 4,
+     "faces": [
+      {
+       "f": 0,
+       "v": "smug"
+      },
+      {
+       "word": 10,
+       "v": "nervous"
+      }
+     ],
+     "look": [
+      -0.04,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       1.11,
+       4.6,
+       7.92
+      ],
+      "target": [
+       0,
+       4.25,
+       0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       1.05,
+       4.6,
+       7.45
+      ],
+      "target": [
+       0,
+       4.25,
+       0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "crowds": [
+    {
+     "palette": "afrique",
+     "count": 24,
+     "area": [
+      -9,
+      -46,
+      9,
+      -12
+     ],
+     "facing": 0,
+     "walk": 0.5,
+     "bothWays": true,
+     "mood": "calm"
+    }
+   ]
+  },
+  {
+   "id": "004",
+   "cue": 11,
+   "set": "villageAfricain",
+   "look": "GRAND_JOUR",
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 36
+   },
+   "actors": [
+    {
+     "character": "kofi",
+     "pos": [
+      0.6,
+      0
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      }
+     ]
+    },
+    {
+     "character": "ombre",
+     "pos": [
+      -3.2,
+      -1
+     ],
+     "yaw": 4,
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "armsUp",
+       "word": 12
+      }
+     ],
+     "ombre": false,
+     "blink": false
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -0.35,
+       4.8,
+       14.96
+      ],
+      "target": [
+       -1.4,
+       3.6,
+       0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -0.52,
+       4.8,
+       12.57
+      ],
+      "target": [
+       -1.4,
+       3.6,
+       0
+      ],
+      "ease": "linear"
+     }
+    ],
+    "shake": [
+     {
+      "f0": 0,
+      "f1": 12,
+      "ampDeg": [
+       0.6,
+       0.6
+      ],
+      "mode": "alt",
+      "decay": 0.75
+     }
+    ]
+   },
+   "crowds": [
+    {
+     "palette": "afrique",
+     "count": 24,
+     "area": [
+      -9,
+      -46,
+      9,
+      -12
+     ],
+     "facing": 0,
+     "walk": 0.5,
+     "bothWays": true,
+     "mood": "calm"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "pop_cloche",
+     "word": 12
+    }
+   ]
+  },
+  {
+   "id": "005",
+   "cue": 15,
+   "set": "marcheAfricain",
+   "look": "GRAND_JOUR",
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 36
+   },
+   "actors": [
+    {
+     "character": "mama",
+     "pos": [
+      0,
+      0
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "happyArcs"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "wave",
+       "at": -2
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -5.61,
+       8,
+       18.41
+      ],
+      "target": [
+       0,
+       4.5,
+       -8
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -4.49,
+       8,
+       13.13
+      ],
+      "target": [
+       0,
+       4.5,
+       -8
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "crowds": [
+    {
+     "palette": "afrique",
+     "count": 26,
+     "area": [
+      -5,
+      -50,
+      5,
+      -10
+     ],
+     "facing": 0,
+     "walk": 0.7,
+     "bothWays": true,
+     "mood": "calm"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "transition",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "006",
+   "cue": 17,
+   "set": "marcheAfricain",
+   "look": "GRAND_JOUR",
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 36
+   },
+   "actors": [
+    {
+     "character": "mama",
+     "pos": [
+      0,
+      0
+     ],
+     "yaw": 10,
+     "faces": [
+      {
+       "f": 0,
+       "v": "neutralTalk"
+      },
+      {
+       "word": 19,
+       "v": "angryFrown"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "shrugOut",
+       "word": 17
+      }
+     ],
+     "talk": true
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       2.9,
+       4.5,
+       11.64
+      ],
+      "target": [
+       0,
+       3.7,
+       0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       2.44,
+       4.5,
+       9.78
+      ],
+      "target": [
+       0,
+       3.7,
+       0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "crowds": [
+    {
+     "palette": "afrique",
+     "count": 22,
+     "area": [
+      -5,
+      -50,
+      5,
+      -10
+     ],
+     "facing": 0,
+     "walk": 0.5,
+     "bothWays": true,
+     "mood": "calm"
+    }
+   ]
+  },
+  {
+   "id": "007",
+   "cue": 20,
+   "set": "salleClasse",
+   "look": "INTERIEUR_CLAIR",
+   "setParams": {
+    "tableau": "7 x 8 = ?",
+    "tables": false
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 36
+   },
+   "actors": [
+    {
+     "character": "maitre",
+     "pos": [
+      2.6,
+      -6
+     ],
+     "yaw": -14,
+     "faces": [
+      {
+       "f": 0,
+       "v": "neutralTalk"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "pointUp",
+       "at": -2
+      }
+     ]
+    },
+    {
+     "character": "kofi",
+     "pos": [
+      -2.2,
+      -3.5
+     ],
+     "yaw": 30,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       0.4,
+       4.8,
+       11.0
+      ],
+      "target": [
+       0.4,
+       3.6,
+       -4
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.4,
+       4.8,
+       8.6
+      ],
+      "target": [
+       0.4,
+       3.6,
+       -4
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "souffle",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "008",
+   "cue": 22,
+   "set": "salleClasse",
+   "look": "INTERIEUR_CLAIR",
+   "setParams": {
+    "tableau": "7 x 8 = ?",
+    "tables": false
+   },
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 36
+   },
+   "actors": [
+    {
+     "character": "kofi",
+     "pos": [
+      -2.8,
+      -2.5
+     ],
+     "yaw": 15,
+     "faces": [
+      {
+       "f": 0,
+       "v": "smug"
+      },
+      {
+       "word": 24,
+       "v": "nervous"
+      }
+     ],
+     "look": [
+      0.05,
+      0
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -0.06,
+       4.6,
+       5.02
+      ],
+      "target": [
+       -2.8,
+       4.25,
+       -2.5
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -0.23,
+       4.6,
+       4.57
+      ],
+      "target": [
+       -2.8,
+       4.25,
+       -2.5
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "rate",
+     "word": 24,
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "009",
+   "cue": 25,
+   "set": "villageAfricain",
+   "look": "SOIR_DORE",
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 36
+   },
+   "actors": [
+    {
+     "character": "awa",
+     "pos": [
+      0,
+      0
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "smug"
+      },
+      {
+       "word": 29,
+       "v": "worried"
+      }
+     ],
+     "talk": true,
+     "ombre": false
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "f": -1,
+      "pos": [
+       -1.67,
+       4.5,
+       11.88
+      ],
+      "target": [
+       -8.91,
+       3.7,
+       -1.25
+      ]
+     },
+     {
+      "f": 5,
+      "pos": [
+       -1.67,
+       4.5,
+       11.88
+      ],
+      "target": [
+       0,
+       3.7,
+       0
+      ],
+      "ease": "easeOutCubic"
+     },
+     {
+      "u": 1,
+      "pos": [
+       -1.4,
+       4.5,
+       9.98
+      ],
+      "target": [
+       0,
+       3.7,
+       0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "crowds": [
+    {
+     "palette": "afrique",
+     "count": 18,
+     "area": [
+      -9,
+      -50,
+      9,
+      -16
+     ],
+     "facing": 0,
+     "walk": 0.5,
+     "bothWays": true,
+     "mood": "calm"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "souffle_court",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "010",
+   "cue": 30,
+   "set": "villageAfricain",
+   "look": "SOIR_DORE",
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 36
+   },
+   "actors": [
+    {
+     "character": "awa",
+     "pos": [
+      0,
+      0
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "deadpan"
+      },
+      {
+       "f": 29,
+       "v": "blank"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "shrugOut",
+       "word": 33
+      }
+     ],
+     "ombre": false
+    },
+    {
+     "character": "kofi",
+     "pos": [
+      5,
+      -4
+     ],
+     "yaw": -30,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "f": 29,
+       "v": "worried"
+      }
+     ]
+    },
+    {
+     "character": "mama",
+     "pos": [
+      -5.4,
+      -5
+     ],
+     "yaw": 30,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "f": 29,
+       "v": "worried"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       3.47,
+       10,
+       19.7
+      ],
+      "target": [
+       0,
+       2.4,
+       0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       2.85,
+       10,
+       16.15
+      ],
+      "target": [
+       0,
+       2.4,
+       0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "boing",
+     "word": 34,
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "011",
+   "cue": 35,
+   "set": "villageAfricain",
+   "look": "SOIR_DORE",
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 36
+   },
+   "actors": [
+    {
+     "character": "awa",
+     "pos": [
+      0,
+      0
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "f": 35,
+       "v": "nervous"
+      }
+     ],
+     "ombre": false
+    },
+    {
+     "character": "kofi",
+     "pos": [
+      3.6,
+      -3.4
+     ],
+     "yaw": -20,
+     "faces": [
+      {
+       "f": 0,
+       "v": "laugh"
+      },
+      {
+       "f": 35,
+       "v": "bigHappy"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "pointUp",
+       "at": -2
+      }
+     ]
+    },
+    {
+     "character": "mama",
+     "pos": [
+      -3.8,
+      -3.6
+     ],
+     "yaw": 20,
+     "faces": [
+      {
+       "f": 0,
+       "v": "laugh"
+      },
+      {
+       "f": 35,
+       "v": "bigHappy"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       1.57,
+       4.8,
+       12.92
+      ],
+      "target": [
+       0,
+       3.6,
+       -2
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       1.32,
+       4.8,
+       10.53
+      ],
+      "target": [
+       0,
+       3.6,
+       -2
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "crowds": [
+    {
+     "palette": "afrique",
+     "count": 30,
+     "area": [
+      -9,
+      -24,
+      9,
+      -7
+     ],
+     "facing": 0,
+     "walk": 0,
+     "bothWays": true,
+     "mood": "cheer"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "foule_joie",
+     "word": 40,
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "012",
+   "cue": 41,
+   "set": "villageAfricain",
+   "look": "NUIT_BLEUE",
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 36
+   },
+   "actors": [],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       8.34,
+       11,
+       19.68
+      ],
+      "target": [
+       0,
+       4.5,
+       -6
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       6.67,
+       11,
+       14.54
+      ],
+      "target": [
+       0,
+       4.5,
+       -6
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "vfx": [
+    {
+     "type": "flocons",
+     "count": 70,
+     "size": 0.1,
+     "color": "#ffe9a0",
+     "vitesse": -0.02
+    }
+   ],
+   "sfx": [
+    {
+     "type": "transition",
+     "at": 0
+    },
+    {
+     "type": "horloge",
+     "word": 44,
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "013",
+   "cue": 45,
+   "set": "villageAfricain",
+   "look": "NUIT_BLEUE",
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 36
+   },
+   "actors": [
+    {
+     "character": "kofi",
+     "pos": [
+      1.8,
+      0
+     ],
+     "yaw": -10,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "word": 49,
+       "v": "scream"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "armsUp",
+       "word": 49
+      }
+     ],
+     "ombre": false
+    },
+    {
+     "character": "mama",
+     "pos": [
+      -2.6,
+      -1.4
+     ],
+     "yaw": 14,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "word": 49,
+       "v": "hollowShock"
+      }
+     ],
+     "ombre": false
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "f": -1,
+      "pos": [
+       2.08,
+       4.5,
+       11.82
+      ],
+      "target": [
+       8.86,
+       3.7,
+       -1.56
+      ]
+     },
+     {
+      "f": 5,
+      "pos": [
+       2.08,
+       4.5,
+       11.82
+      ],
+      "target": [
+       0,
+       3.7,
+       0
+      ],
+      "ease": "easeOutCubic"
+     },
+     {
+      "u": 1,
+      "pos": [
+       1.75,
+       4.5,
+       9.93
+      ],
+      "target": [
+       0,
+       3.7,
+       0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "souffle",
+     "at": 0
+    },
+    {
+     "type": "revelation",
+     "word": 49
+    }
+   ]
+  },
+  {
+   "id": "014",
+   "cue": 50,
+   "set": "villageAfricain",
+   "look": "NUIT_BLEUE",
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 36
+   },
+   "actors": [
+    {
+     "character": "awa",
+     "pos": [
+      0,
+      0
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "nervous"
+      },
+      {
+       "word": 52,
+       "v": "hollowShock"
+      }
+     ],
+     "talk": true,
+     "ombre": false
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -0.84,
+       4.6,
+       7.96
+      ],
+      "target": [
+       0,
+       4.25,
+       0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -0.79,
+       4.6,
+       7.48
+      ],
+      "target": [
+       0,
+       4.25,
+       0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "tam_tam",
+     "word": 51,
+     "gain": -5
+    }
+   ]
+  },
+  {
+   "id": "015",
+   "cue": 53,
+   "set": "villageAfricain",
+   "look": "NUIT_BLEUE",
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 36
+   },
+   "actors": [
+    {
+     "character": "awa",
+     "pos": [
+      0,
+      0
+     ],
+     "yaw": 180,
+     "faces": [
+      {
+       "f": 0,
+       "v": "worried"
+      },
+      {
+       "f": 30,
+       "v": "nervous"
+      }
+     ],
+     "ombre": false
+    },
+    {
+     "character": "ombre",
+     "pos": [
+      -2.6,
+      -8
+     ],
+     "yaw": 8,
+     "faces": [
+      {
+       "f": 0,
+       "v": "blank"
+      },
+      {
+       "f": 30,
+       "v": "worried"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "wave",
+       "word": 57
+      }
+     ],
+     "ombre": false,
+     "blink": false
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       1.08,
+       5.8,
+       11.82
+      ],
+      "target": [
+       -1,
+       4.3,
+       0
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       0.88,
+       5.8,
+       10.64
+      ],
+      "target": [
+       -1,
+       4.3,
+       0
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "tonnerre",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "016",
+   "cue": 58,
+   "set": "villageAfricain",
+   "look": "NUIT_BLEUE",
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 36
+   },
+   "actors": [
+    {
+     "character": "ombre",
+     "pos": [
+      -2.6,
+      -8
+     ],
+     "yaw": 0,
+     "faces": [
+      {
+       "f": 0,
+       "v": "neutralTalk"
+      },
+      {
+       "word": 62,
+       "v": "bigHappy"
+      }
+     ],
+     "talk": true,
+     "ombre": false,
+     "blink": false
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       -2.04,
+       4.6,
+       -0.02
+      ],
+      "target": [
+       -2.6,
+       4.25,
+       -8
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       -2.08,
+       4.6,
+       -0.5
+      ],
+      "target": [
+       -2.6,
+       4.25,
+       -8
+      ],
+      "ease": "linear"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "pop_grave",
+     "at": 0
+    }
+   ]
+  },
+  {
+   "id": "017",
+   "cue": 63,
+   "set": "villageAfricain",
+   "look": "NUIT_BLEUE",
+   "shadow": {
+    "focus": [
+     0,
+     0,
+     -10
+    ],
+    "extent": 36
+   },
+   "actors": [
+    {
+     "character": "awa",
+     "pos": [
+      -1.4,
+      -3
+     ],
+     "yaw": 120,
+     "faces": [
+      {
+       "f": 0,
+       "v": "hollowShock"
+      }
+     ],
+     "ombre": false
+    },
+    {
+     "character": "ombre",
+     "pos": [
+      2.2,
+      -5.6
+     ],
+     "yaw": -50,
+     "faces": [
+      {
+       "f": 0,
+       "v": "bigHappy"
+      }
+     ],
+     "clips": [
+      {
+       "clip": "reachForward",
+       "word": 65
+      }
+     ],
+     "ombre": false,
+     "blink": false
+    }
+   ],
+   "camera": {
+    "fov": 47,
+    "keys": [
+     {
+      "u": 0,
+      "pos": [
+       5.99,
+       4.5,
+       8.79
+      ],
+      "target": [
+       0.3,
+       3.7,
+       -4
+      ]
+     },
+     {
+      "u": 1,
+      "pos": [
+       5.08,
+       4.5,
+       6.74
+      ],
+      "target": [
+       0.3,
+       3.7,
+       -4
+      ],
+      "ease": "linear"
+     }
+    ],
+    "shake": [
+     {
+      "f0": 0,
+      "f1": 60,
+      "ampDeg": [
+       0.2,
+       0.3
+      ],
+      "mode": "random"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "type": "magie",
+     "word": 65
+    }
+   ]
+  }
+ ]
+}

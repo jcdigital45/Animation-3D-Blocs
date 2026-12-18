@@ -1,0 +1,32 @@
+# Exemple complet : 17 plans, 4 lieux, 3 lumières. Copie la méthode, pas l'histoire.
+import sys; sys.path.insert(0, "scripts")
+from histoire import *
+
+H = Histoire("projects/exemple", noms=["Menteuse"])
+H.lieu("village", "villageAfricain", "GRAND_JOUR")
+H.lieu("marche", "marcheAfricain", "GRAND_JOUR")
+H.lieu("classe", "salleClasse", "INTERIEUR_CLAIR", {"tableau": "7 x 8 = ?", "tables": False})
+H.lieu("soir", "villageAfricain", "SOIR_DORE")
+H.lieu("nuit", "villageAfricain", "NUIT_BLEUE")
+
+gens = foule("afrique", 24, (-9, -46, 9, -12))
+fantome = dict(ombre=False, blink=False)
+
+H.plan("Dans ce village,", "village", large(0, -6, haut=10, entree="recule"), [P("awa", 0, 0, 0, "bigHappy")], foule=[gens], sons=["souffle_long"])
+H.plan("ton ombre dit", "village", duo(1.2, 0, 6, entree="droite", dist=14), [P("kofi", 0, 0, 8, "neutralTalk", ("toujours", "pointUp"), parle=True), P("ombre", 3.4, -2, 0, "blank", **fantome)], foule=[gens], sons=["pop"])
+H.plan("Tu mens ?", "village", gros(0, 0), [P("kofi", 0, 0, 4, ["smug", ("mens", "nervous")], regard=(-.04, 0))], foule=[gens])
+H.plan("Elle lève la main.", "village", duo(-1.4, 0, 4, secousse="choc"), [P("kofi", 0.6, 0, 0, "worried"), P("ombre", -3.2, -1, 4, "bigHappy", ("lève", "armsUp"), **fantome)], foule=[gens], sons=[("lève", "pop_cloche")])
+H.plan("Au marché,", "marche", large(0, -8, -12), [P("mama", 0, 0, 0, "happyArcs", "wave")], foule=[foule("afrique", 26, (-5, -50, 5, -10), marche=.7)], sons=["transition"])
+H.plan("personne ne triche.", "marche", moyen(0, 0, 14), [P("mama", 0, 0, 10, ["neutralTalk", ("triche", "angryFrown")], ("personne", "shrugOut"), parle=True)], foule=[foule("afrique", 22, (-5, -50, 5, -10))])
+H.plan("À l'école,", "classe", duo(.4, -4, 0), [P("maitre", 2.6, -6, -14, "neutralTalk", "pointUp"), P("kofi", -2.2, -3.5, 30, "blank")], sons=["souffle"])
+H.plan("personne ne copie.", "classe", gros(-2.8, -2.5, 20), [P("kofi", -2.8, -2.5, 15, ["smug", ("copie", "nervous")], regard=(.05, 0))], sons=[("copie", "rate", {"gain": -6})])
+H.plan("Mais voici le plus bizarre.", "soir", moyen(0, 0, -8, entree="gauche"), [P("awa", 0, 0, 0, ["smug", ("bizarre", "worried")], parle=True, ombre=False)], foule=[foule("afrique", 18, (-9, -50, 9, -16))], sons=["souffle_court"])
+H.plan("Moi, je n'ai pas", "soir", haute(0, 0, 10, dist=20, haut=10, vise=2.4), [P("awa", 0, 0, 0, "deadpan", ("pas", "shrugOut"), ombre=False), P("kofi", 5, -4, -30, "blank"), P("mama", -5.4, -5, 30, "blank")], sons=[("d'ombre", "boing", {"gain": -4})])
+H.plan("Alors tout le monde", "soir", duo(0, -2, 6), [P("awa", 0, 0, 0, "worried", ombre=False), P("kofi", 3.6, -3.4, -20, "laugh", "pointUp"), P("mama", -3.8, -3.6, 20, "laugh")], foule=[foule("afrique", 30, (-9, -24, 9, -7), marche=0, humeur="cheer")], sons=[("Menteuse", "foule_joie", {"gain": -8})])
+H.plan("Et puis une nuit,", "nuit", large(0, -6, 18, haut=11), [], sons=["transition", ("nuit", "horloge", {"gain": -8})], effets=[{"type": "flocons", "count": 70, "size": .1, "color": "#ffe9a0", "vitesse": -.02}])
+H.plan("toutes les ombres ont", "nuit", moyen(0, 0, 10, entree="droite"), [P("kofi", 1.8, 0, -10, ["blank", ("disparu", "scream")], ("disparu", "armsUp"), ombre=False), P("mama", -2.6, -1.4, 14, ["worried", ("disparu", "hollowShock")], ombre=False)], sons=["souffle", ("disparu", "revelation")])
+H.plan("Toutes,", "nuit", gros(0, 0, -6), [P("awa", 0, 0, 0, ["nervous", ("une", "hollowShock")], parle=True, ombre=False)], sons=[("sauf", "tam_tam", {"gain": -5})])
+H.plan("Elle attendait devant ma", "nuit", dos(-1, 0, 10), [P("awa", 0, 0, 180, "worried", ombre=False), P("ombre", -2.6, -8, 8, "blank", ("porte", "wave"), **fantome)], sons=["tonnerre"])
+H.plan("Et elle m'a dit :", "nuit", gros(-2.6, -8, 4), [P("ombre", -2.6, -8, 0, ["neutralTalk", ("enfin", "bigHappy")], parle=True, **fantome)], sons=["pop_grave"])
+H.plan("je t'ai retrouvée.", "nuit", moyen(0.3, -4, 24, dist=14, secousse="tremble"), [P("awa", -1.4, -3, 120, ["hollowShock"], ombre=False), P("ombre", 2.2, -5.6, -50, "bigHappy", ("retrouvée", "reachForward"), **fantome)], sons=[("retrouvée", "magie")])
+H.fin()
