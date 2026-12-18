@@ -1,0 +1,7 @@
+{
+ "awa": { "peau": "#8f5c3a", "taille": 0.9, "coiffure": ["tresses", "#17120f"], "haut": { "motif": "wax", "couleur": "#f6bd1e", "couleur2": "#1f5a8a" }, "manches": { "longueur": 0.42 }, "jupe": { "longueur": 0.75 }, "chaussures": "#e0482e" },
+ "kofi": { "peau": "#7a4c2e", "taille": 0.92, "coiffure": ["afro", "#17120f"], "haut": { "motif": "rayures", "couleur": "#1f8a64", "couleur2": "#f2efe6", "bandes": 5 }, "bas": { "couleur": "#2b3a6a" }, "chaussures": "#f2f0ee" },
+ "mama": { "peau": "#a56c42", "coiffure": ["foulard", "#e0482e"], "haut": { "motif": "wax", "couleur": "#1f8a98", "couleur2": "#f6bd1e" }, "manches": { "longueur": 0.6 }, "jupe": { "longueur": 1 }, "accessoires": [["collier", "#f6bd1e"]] },
+ "maitre": { "peau": "#7a4c2e", "taille": 1.08, "coiffure": ["chechia", "#b8282e"], "haut": { "motif": "boubou", "couleur": "#f0f2f6", "couleur2": "#c8922a" }, "jupe": { "longueur": 0.92 }, "chaussures": "#6a4020", "accessoires": ["lunettes"] },
+ "ombre": { "peau": "#5a5fa8", "taille": 0.9, "coiffure": ["tresses", "#22264e"], "haut": { "motif": "uni", "couleur": "#2f3468" }, "jupe": { "longueur": 0.75 }, "chaussures": "#1c1e3c" }
+}

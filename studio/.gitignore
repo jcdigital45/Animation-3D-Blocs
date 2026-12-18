@@ -1,0 +1,10 @@
+node_modules/
+.cache/
+.venv/
+__pycache__/
+sortie/
+projets/*/audio/
+projets/*/son.wav
+projets/*/film.json
+projets/*/etiquettes.json
+projets/*/bruitages.json

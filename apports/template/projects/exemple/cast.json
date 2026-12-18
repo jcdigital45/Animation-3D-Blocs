@@ -1,7 +1,0 @@
-{
- "awa":    { "skin": "#8a5836", "hair": { "style": "tresses", "color": "#17120f" }, "outfit": { "torso": { "kind": "wax", "color": "#f2b81c", "color2": "#1f5a8a" }, "sleeves": { "color": "#f2b81c", "length": 0.45 }, "jupe": { "length": 0.75 }, "legs": { "color": "#8a5836", "shoes": "#3a2014" } } },
- "kofi":   { "skin": "#6b4228", "hair": { "style": "afro", "color": "#17120f" }, "outfit": { "torso": { "kind": "stripes", "color": "#1f7a5a", "color2": "#f2efe6", "bands": 5 }, "legs": { "color": "#2b3a57", "shoes": "#f2f0ee" } } },
- "mama":   { "skin": "#9c663e", "hair": { "style": "foulard", "color": "#d8402a" }, "outfit": { "torso": { "kind": "wax", "color": "#2a7a8a", "color2": "#f2b420" }, "jupe": { "length": 1 }, "legs": { "color": "#9c663e", "shoes": "#3a2014" } } },
- "maitre": { "skin": "#7a4c2e", "hair": { "style": "chechia", "color": "#b02a20" }, "outfit": { "torso": { "kind": "boubou", "color": "#eef2f6", "trim": "#c8962a" }, "jupe": { "length": 0.9 }, "legs": { "color": "#eef2f6", "shoes": "#6a4020" } } },
- "ombre":  { "skin": "#565c9c", "hair": { "style": "tresses", "color": "#23264a" }, "outfit": { "torso": { "kind": "plain", "color": "#2c3060" }, "jupe": { "length": 0.75 }, "legs": { "color": "#2c3060", "shoes": "#1c1e3c" } } }
-}

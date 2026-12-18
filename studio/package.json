@@ -1,0 +1,1 @@
+{ "name": "animation-3d-blocs", "version": "2.0.0", "private": true, "type": "module", "description": "Histoires animées 3D en blocs, en français. Par JC DIGITAL.", "author": "JC DIGITAL", "dependencies": { "playwright-core": "^1.50.0", "three": "0.187.0" } }
