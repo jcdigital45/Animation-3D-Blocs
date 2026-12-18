@@ -55,9 +55,14 @@ Crée une histoire animée avec Animation 3D Blocs
 
 **L'assemblage dit que le skill original a changé ?** Son créateur a publié une nouvelle version. Ouvre une « Issue » ici pour demander la mise à jour.
 
-## Licence
-Les apports de **JC DIGITAL** : tu peux les **utiliser et les partager**, mais pas les modifier ni les revendre. Voir [LICENCE.md](LICENCE.md).
-Le moteur 3D appartient à son auteur : ne republie pas le skill complet assemblé sans son accord. Voir [CREDITS.md](CREDITS.md).
+## Auteurs et licence
+| Partie | Auteur | Droits |
+|---|---|---|
+| Version française, 13 décors, tenues, outils, musique, programme d'assemblage | **JC DIGITAL** (Jean-Claude) | Utiliser et partager, sans modifier ni revendre : [LICENCE.md](LICENCE.md) |
+| Moteur 3D d'origine, skill anglais `blocky-3d-story-video` | **Son créateur** (nom et lien à venir) | Tous ses droits lui restent. Son code n'est pas dans ce dépôt : il se télécharge chez lui |
+| Police Poppins, sons CC0, Three.js, Remotion | Leurs auteurs | Voir [CREDITS.md](CREDITS.md) |
+
+Merci au créateur du skill anglais, sans qui cette version n'existerait pas. Ne republie pas le skill complet assemblé sans son accord.
 
 ## JC DIGITAL
 [Chaîne YouTube](https://www.youtube.com/@JCTECH2) · [Site web](https://jcdigitalpro.com)
